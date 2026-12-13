@@ -1,24 +1,28 @@
 ---
 title: 2026-12-08-X English Topic Brief
-headline: Banana 3 warmup · agent consortium rumor · waiting on GA
+headline: Interoperable Context group · kepano pushback · LMArena stealth route · week-ahead rumors
 type: x-en-topic-brief
 date: 2026-12-08
-tags: [x-en-topic-brief, ai, nano-banana, agents]
-source: x.com (warmup posts)
+tags: [x-en-topic-brief, ai, agents, interoperable-context, nvidia, openai, microsoft, notion, obsidian, nano-banana, lmarena]
+source: x.com (@tomwarren, @verge, @kepano, @Mr_Salio, @OfficialLoganK, @GoogleAIStudio, @imjustnewatai, @aitrackerbot); Reuters
 window: 2026-12-07 08:00 to 2026-12-08 08:00 (Asia/Shanghai)
-generated: 2026-12-13T22:20:00+08:00
-coverage: thin
+generated: 2026-12-13T22:30:00+08:00
+coverage: partial
 ---
 # X English Topic Brief (2026-12-08)
 
-EN waiting on Google GA; arena screenshots drive expectation. Agent-data consortium talk arrives via secondhand wires without a citable official main post.
+Two threads led the English timeline on Monday. Nvidia, Microsoft, OpenAI, and Notion launched "Interoperable Context," a commitment to let different AI agents share data and context; Obsidian CEO kepano then argued that real interoperability needs no one's permission (~245k impressions). Separately, users began posting about a model named gemini-nano-banana-2.1 on LMArena and reading it as a sign of Nano Banana 3, and near the end of the window Google AI Studio lead Logan Kilpatrick posted a GIF with no text, which users read as a teaser.
 
 ## Today's must-reads
 
-1. **Nano Banana 3 warmup / stealth route.** [Mr_Salio](https://x.com/Mr_Salio/status/2130084141496496571) et al. Verification: **author-claim**.
+1. **Nvidia, Microsoft, OpenAI, and Notion launch Interoperable Context.** Reuters reported on Dec 7 ([reposted on investing.com](https://www.investing.com/news/stock-market-news/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable-5071503)) that the three companies are forming a consortium to help users exchange data between different AI agents, according to a letter posted on the initiative's website on Monday. Notion is also part of the group; the letter invites others to join and says not all data needs to be shared, since conversation histories, memories, and personalization may reasonably stay private within an agent or platform. The Verge's [tomwarren](https://x.com/tomwarren/status/2130006548651102492) (~20.5k impressions, 125 likes) and [verge](https://x.com/verge/status/2130009196724965763) (~15.2k impressions) say the plan includes adopting existing AI interoperability standards and developing new ones if necessary. [vibe_metrics](https://x.com/vibe_metrics/status/2130026288224031061) framed the commitment as skills, plugins, and instructions moving with you when you switch agents. Verification: Reuters report and Verge posts **verified** as published; no delivery timeline was given.
 
-2. **Agent-data consortium letter relays.** Verification: **unverified**.
+2. **kepano: interoperability requires no permission.** Obsidian CEO [kepano](https://x.com/kepano/status/2130033730664452365) writes that when your data is stored by a third party, connecting two apps through an API "is not interoperability. It's permissioned access," and that if moving your work requires an active account or a vendor's permission, you do not own your context. He argues real interoperability comes from open formats you own (plain text, Markdown, JSON, CSV, SQLite), which any app or agent can read offline without a login or API key, and invites companies that support "file over app" to add their names to a list in an open-source repo. Heat: ~245k impressions, 2,023 likes, 836 bookmarks, the highest-engagement post on this topic in the window. Verification: opinion post, **author-claim**.
+
+3. **Users say a gemini-nano-banana-2.1 model on LMArena is Nano Banana 3.** [Mr_Salio](https://x.com/Mr_Salio/status/2130084141496496571) (Dec 8, 07:36 Shanghai) posted "Nano Banana 3 is Stealth Routing on LmArena. Google is testing under 'gemini nano banana 2.1'. It looks nice," with sample images (~4,727 impressions, 69 likes). Chinese-language user [zhang_baoqing](https://x.com/zhang_baoqing/status/2130074750382973172) says Nano Banana 3 is currently served on LMArena under the name `gemini-nano-banana-2.1` (~521 impressions). [Angaisb_](https://x.com/Angaisb_/status/2130089635283890645) posted "We're finally getting Nano Banana 3 I can't wait!!!" (~4,864 impressions, 184 likes). Verification: user observations, **author-claim**; no Google confirmation of the route's identity appears in these posts.
 
 ## More topics
 
-- Formal launch posts appear in the 12/09 window (DeepMind ~7.7M-impression main post).
+- **Logan Kilpatrick GIF read as a teaser.** [OfficialLoganK](https://x.com/OfficialLoganK/status/2130088951138427261) (Dec 8, 07:55 Shanghai; ~1.26M impressions, 12,955 likes) posted only a GIF, with no text. [ikanchan722](https://x.com/ikanchan722/status/2130089712845234515) (~1.9k impressions) called it a "glowing neon banana teaser" signaling a Gemini 4 Neon and Nano Banana image upgrade. Verification: post exists **verified**; the teaser reading is **author-claim**.
+- **Google AI Studio: 7 things Googlers built with Gemini 4 Neon.** [GoogleAIStudio](https://x.com/GoogleAIStudio/status/2129977447986663483) (~120k impressions, 1,231 likes, 589 bookmarks) shows projects ranging from a zero-asset Mont Blanc ski sim and a 3D version of Alan Turing's 1936 study to real-time computer vision inside Google Sheets. Verification: **verified**.
+- **Week-ahead rumor roundups.** [imjustnewatai](https://x.com/imjustnewatai/status/2129779906531734003) (~21.2k impressions, 242 likes) says recent Claude Code builds added routing for Sonnet 5.6+, a 2M-token context window, and a "slow budget" tier; that a Google engineer's unit test leaked three Gemini 4 names (Krypton, Cobalt, Gluon); and that an xAI-linked teaser hid a "9" in the Grok 4.8 logo, pointing to Dec 9. [aitrackerbot](https://x.com/aitrackerbot/status/2129803126118993969) (~3.9k impressions) says Alibaba's Wan 4.0 appeared in Higgsfield, Meta's "Tinsel Alpha" stealth model is live on OpenRouter and other gateways, and Qwen-4-27B shows up in Hugging Face docs. Verification: **unverified** rumors.

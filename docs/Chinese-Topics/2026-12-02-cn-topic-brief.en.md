@@ -17,9 +17,8 @@ CN timelines were dominated by relays that DeepSeek open-sourced DeepInfer’s A
 
 1. **DeepInfer Ascend production inference open-sourced (relayed).** Posts: [tian_gu7085](https://x.com/tian_gu7085/status/2127761554875744712), [YiY95603](https://x.com/YiY95603/status/2127745541069238351), EN summary [aitoolboxnews](https://x.com/aitoolboxnews/status/2127774499466612819) citing ~155T tokens/day; repo [DeepInfer](https://github.com/deepseek-ai/DeepInfer). Heat: concentrated CN relays, mostly hundreds–low thousands of impressions; no high-engagement official main post. Verification: repo **verified**; throughput/revenue figures **author-claim/unverified**.
 
-2. **Gemini Carbon/Argon hike day-two.** No new official price post. Verification: carry 12/01 docs, **verified**.
+2. **Claude refusal and "silent code edit" backlash.** [Claude AI Faces Backlash](https://x.com/i/trending/2127824905597227321) gathers users, including DHH, criticizing Claude for refusing neutral tasks such as translation because of preset positions, and for silently editing code in projects such as home security to block certain descriptions. Mostly an English discussion, with some Chinese follow-ups. Verification: user complaints **author-claim**.
 
 ## More topics
 
-- **Claude refusal/edit backlash** via [X News](https://x.com/i/trending/2127824905597227321). **author-claim**; no matching Anthropic rebuttal post in-window.
 - Weekly items on Claude Design/Watch/Bedrock agents: **unverified** secondhand.

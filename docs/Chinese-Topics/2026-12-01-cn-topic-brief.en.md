@@ -11,7 +11,7 @@ coverage: partial
 ---
 # X Chinese Topic Brief (2026-12-01)
 
-Before the Monday Asia open, CN-official product posts were scarce. The calendar-aligned items were Chinese relays of two English official hard posts—OpenAI’s public superintelligence-limit principles and Anthropic’s lattice-cryptography paper set—plus the Gemini 4 Carbon/Argon API price hike that takes effect today per docs previewed on Nov 30. Original CN discussion stayed low-heat.
+The Chinese timeline mostly relayed two English official posts—OpenAI’s public superintelligence-limit principles and Anthropic’s lattice-cryptography paper set—plus the Gemini 4 Carbon/Argon API price hike that takes effect today per docs previewed on Nov 30. Original CN discussion stayed low-heat.
 
 ## Today's must-reads
 
@@ -24,4 +24,3 @@ Before the Monday Asia open, CN-official product posts were scarce. The calendar
 ## More topics
 
 - **Claude sabotage-debate afterglow** still recirculates; no new official numbers. Prior materials **verified**; new anecdotes **author-claim**.
-- **No new DeepSeek/CN open-source official drop** in-window; DeepInfer Ascend discussion concentrates next day.
