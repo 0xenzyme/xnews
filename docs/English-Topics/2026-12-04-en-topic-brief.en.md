@@ -1,0 +1,24 @@
+---
+title: 2026-12-04-X English Topic Brief
+headline: Cognition/Baseten raises · OpenAI Foundation · alignment measurement
+type: x-en-topic-brief
+date: 2026-12-04
+tags: [x-en-topic-brief, ai, cognition, baseten, openai]
+source: x.com (funding relays; @OpenAI)
+window: 2026-12-03 08:00 to 2026-12-04 08:00 (Asia/Shanghai)
+generated: 2026-12-13T11:20:00+08:00
+coverage: partial
+---
+# X English Topic Brief (2026-12-04)
+
+Private-market raise roundups led; OpenAI also posted on measuring alignment.
+
+## Today's must-reads
+
+1. **Cognition/Baseten raise relays** (Daily §1). author-claim.
+2. **OpenAI Foundation $100M** (Daily §2). verified.
+3. **OpenAI on measuring alignment** ([post](https://x.com/OpenAI/status/2128551052429635794)). verified.
+
+## More topics
+
+- Weekly API/hearing items (unverified).
