@@ -1,27 +1,27 @@
 ---
 title: 2026-12-01-X 中文热点简报
-headline: Gemini 涨价生效 · OpenAI 设限 · 格密码论文
+headline: 超智能设限 · 格密码论文 · Gemini 涨价生效
 type: x-cn-topic-brief
 date: 2026-12-01
-tags: [x-cn-topic-brief, ai, gemini, openai, anthropic]
-source: x.com（@OpenAI、@AnthropicAI；谷歌定价文档）
+tags: [x-cn-topic-brief, ai, openai, anthropic, gemini, superintelligence, lattice-crypto, api-pricing]
+source: x.com（@OpenAI、@sama、@AnthropicAI；另引此前谷歌定价文档）
 window: 2026-11-30 08:00 至 2026-12-01 08:00（Asia/Shanghai）
-generated: 2026-12-13T11:20:00+08:00
+generated: 2026-12-13T22:20:00+08:00
 coverage: partial
 ---
 # X 中文热点简报（2026-12-01）
 
-中文官方账号本窗口几乎没有新产品帖。真正对齐日历的是 Gemini API 涨价生效；OpenAI / Anthropic 的英文官方帖在中文时间线有转发，但不是主场热搜。
+周一亚洲早盘前，中文官方账号几乎没有新产品帖。真正对齐日历的是两件英文官方硬信息的中文转述：OpenAI 把「对超智能设限」写成公开原则，Anthropic 放出格密码理论论文组；以及 11 月 30 日早报已预告、今天起按文档生效的 Gemini 4 Carbon / Argon API 涨价。中文原创讨论热度偏低，主场仍在跟帖与截图。
 
 ## 今日必读
 
-1. **Gemini 4 Carbon / Argon API 今日起涨价**（见 Daily 第 3 节）。中文角度：走官方或中转 Carbon 的团队，成本按文档翻倍。热度：中文讨论偏文档转述。状态：可起草；verified。
+1. **Gemini 4 Carbon / Argon API 自 12 月 1 日起按计划翻倍。** 对走谷歌官方或中转用 Carbon/Argon 的团队，这是账单级变化；Neon 在此前文档中未同步上调。本窗口没有新的谷歌中文/官方 X 促销帖，变化按既有开发者定价日历落地。热度：中文讨论以文档转述为主，互动偏低。核验：以谷歌定价/changelog 文档与 11/30 早报引用为准，**verified**；本窗口未重新抓取价目表全文。
 
-2. **OpenAI 公开「超智能设限」原则**（见 Daily 第 1 节）。中文角度：政策向叙事，适合一句话带过。热度：中文跟帖有限。状态：可起草；官方帖 verified。
+2. **OpenAI 公开「人必须掌控未来」的超智能设限原则。** [@OpenAI](https://x.com/OpenAI/status/2127474840118702200) 写 AI 应扩大人类潜能而非削弱能动性，并主张对超智能相对人类的能力设上限，且上限可随安全措施信心上调；[@sama](https://x.com/sama/status/2127481816756216165) 同窗口纪念 ChatGPT 四周年并表示对未来四年「有更多保留」。中文角度：政策向叙事，适合跟进「实验室自己谈设限」，不是新模型发布。热度：主帖约 168 万曝光、5,622 赞、598 转发；sama 四周年帖约 151 万曝光、26,527 赞。核验：官方帖 **verified**；完整政策白皮书页本窗口未见。
 
-3. **Anthropic 格密码论文组**（见 Daily 第 2 节）。中文角度：安全研究向，互动在英文侧极高。状态：可起草；官方帖 verified，PDF 未逐篇核。
+3. **Anthropic 发布格密码（lattice cryptography）理论论文组。** [@AnthropicAI](https://x.com/AnthropicAI/status/2127538548119339339) 称论文讨论即使用量子计算机也被认为难解的数学问题，用于保护数据，并与评估模型能力相关；发帖约 11 月 30 日 23:01 UTC（上海 12 月 1 日 07:01），仍在本早报窗口内。中文角度：安全研究向，英文曝光极高、中文多为摘要转发。热度：约 1,069 万曝光、44,989 赞、7,196 转发。核验：官方发帖 **verified**；具体论文标题与 PDF 本窗口未逐篇打开。
 
 ## 更多话题
 
-- **周末 Claude「破坏研究」余波仍在转。** 主证据仍是 11/30 早报写过的 Arbus 否认与 Du 实验，本窗口无新官方数字。核验：沿用此前 verified 材料。
-- **DeepSeek / 国产开源本窗口无新官宣。** 次日才出现 DeepInfer 昇腾开源讨论。核验：本窗不写进必读。
+- **周末 Claude「破坏研究」余波仍有中文跟帖。** 主证据仍是 11/30 早报写过的 Arbus 否认与 Du 对照实验；本窗口无新的官方数字。核验：沿用此前 **verified** 材料，新个案仍为 **author-claim**。
+- **DeepSeek / 国产开源本窗口无新官宣。** DeepInfer 昇腾开源讨论在次日窗口集中出现。
