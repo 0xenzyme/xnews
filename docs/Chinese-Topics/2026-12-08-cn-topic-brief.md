@@ -19,7 +19,7 @@ coverage: partial
 
 2. **社区：LMArena 上的 gemini-nano-banana-2.1 被指为 Nano Banana 3。** 中文用户 [@zhang_baoqing](https://x.com/zhang_baoqing/status/2130074750382973172)（上海 12 月 8 日 06:59）称「Nano Banana 3 目前在 LMArena 上以 `gemini-nano-banana-2.1` 的名称提供服务」（约 521 曝光）。[@Mr_Salio](https://x.com/Mr_Salio/status/2130084141496496571)（07:36）称「Nano Banana 3 is Stealth Routing on LmArena」，Google 以「gemini nano banana 2.1」之名测试，并附样张（约 4,727 曝光、69 赞）。[@Angaisb_](https://x.com/Angaisb_/status/2130089635283890645) 发帖期待 Nano Banana 3（约 4,864 曝光、184 赞）。中文角度：竞技场观察帖，帖中没有 Google 官方确认该路由身份。核验：用户观察 **author-claim**。
 
-3. **OpenRouter 一周数据：中国模型调用量仍居首，但差距收窄。** [@hhp121222](https://x.com/hhp121222/status/2129914591161565416)（约 894 曝光）整理称：11 月 30 日至 12 月 6 日，OpenRouter 总调用量 235 万亿 token，比上周 252 万亿下降约 6.7%；前十模型中中国模型占 7 席，合计 135.43 万亿 token，环比下降 18.4%；美国模型占 3 席，合计 21.26 万亿，环比增长 16.4%。帖中称 DeepSeek V4.1 Flash 1017 连续七周居首，单周 85.9 万亿 token；Claude Opus 5.5 环比增长 40% 至 9.21 万亿，升至第五。按文本请求次数算，帖中称上周中国四家合计 43.9%，美国四家合计 46.9%。核验：**author-claim**（用户整理，本期未打开 OpenRouter 原始榜单）。
+3. **OpenRouter 一周数据：中国模型调用量仍居首，但差距收窄。** [@hhp121222](https://x.com/hhp121222/status/2129914591161565416)（约 894 曝光）整理称：11 月 30 日至 12 月 6 日，OpenRouter 总调用量 235 万亿 token，比上周 252 万亿下降约 6.7%；前十模型中中国模型占 7 席，合计 135.43 万亿 token，环比下降 18.4%；美国模型占 3 席，合计 21.26 万亿，环比增长 16.4%。帖中称 DeepSeek V4.1 Flash 1017 连续七周居首，单周 85.9 万亿 token；Claude Opus 5.5 环比增长 40% 至 9.21 万亿，升至第五。按文本请求次数算，帖中称上周中国四家合计 43.9%，美国四家合计 46.9%。核验：**author-claim**（用户整理，OpenRouter 原始榜单尚未核对）。
 
 ## 更多话题
 

@@ -19,7 +19,7 @@ coverage: partial
 
 2. **DeepSeek IPO 传闻次日继续被引用。** 口径同 12/11：路透匿名信源约 2500 亿美元估值、2027 年 2 月初递表；公司官方 X 未见确认。热度：中文转述仍密。核验：**unverified**。
 
-3. **Anthropic 更新 2026 年 8 月 Risk Report 中的自动化 AI 研发与不对齐评估。** [@AnthropicAI](https://x.com/AnthropicAI/status/2131186019987063040) 约 230 万曝光、4,943 赞（12 月 11 日 00:35 UTC = 08:35 上海）。社区转述有「风险升至不确定、预训练推迟」等说法。核验：更新存在 **verified**；部分细项若仅见于转述 → **author-claim**（风险报告页本运行抓取曾 404）。
+3. **Anthropic 更新 2026 年 8 月 Risk Report 中的自动化 AI 研发与不对齐评估。** [@AnthropicAI](https://x.com/AnthropicAI/status/2131186019987063040) 约 230 万曝光、4,943 赞（12 月 11 日 00:35 UTC = 08:35 上海）。社区转述有「风险升至不确定、预训练推迟」等说法。核验：更新存在 **verified**；部分细项若仅见于转述 → **author-claim**（风险报告页此前打开时曾返回 404）。
 
 ## 更多话题
 

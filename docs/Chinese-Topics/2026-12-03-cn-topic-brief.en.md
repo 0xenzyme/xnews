@@ -17,7 +17,7 @@ CN coverage was mostly relays of English official posts, but the hard facts are 
 
 1. **ChatGPT Dots on Plus/Pro/Business/Enterprise worldwide, including EEA/UK/CH.** Blog [Bringing dots to more people](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/); [OpenAI post](https://x.com/OpenAI/status/2128136924430991456) (~4.97M impressions, 16,761 likes). CN angle: always-on agents leave the Pro-only shelf. Verification: **verified**. Salesforce plugin follow-up: [post](https://x.com/OpenAI/status/2128235894683648028).
 
-2. **Gemini 4 Live + Live Translate.** [DeepMind](https://x.com/GoogleDeepMind/status/2128176059686248660) (~252k impressions, 4,386 likes); [AI Studio](https://x.com/GoogleAIStudio/status/2128177324956721495) claimed >3× better time-to-first-audio vs 3.8 Live. Verification: **verified** official posts; matching blog URL 404’d this run—rely on X text.
+2. **Gemini 4 Live + Live Translate.** [DeepMind](https://x.com/GoogleDeepMind/status/2128176059686248660) (~252k impressions, 4,386 likes); [AI Studio](https://x.com/GoogleAIStudio/status/2128177324956721495) claimed >3× better time-to-first-audio vs 3.8 Live. Verification: **verified** official posts; the matching blog page returned a 404, so details follow the X posts.
 
 ## More topics
 

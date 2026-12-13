@@ -24,5 +24,5 @@ coverage: partial
 ## 更多话题
 
 - WebDev / Coding Index 截图帖称 Astra 在部分榜登顶或紧追（[@kaef4iik](https://x.com/kaef4iik/status/2132073903648280923)、[@BeyondVector](https://x.com/BeyondVector/status/2131931216001794420)）——**author-claim**，以 Arena/AA 官方页为准。
-- Microsoft MAI Code 2.1 与 GPT-6.2 同档、低价叙事的零星帖——**author-claim**，非本窗主线。
+- Microsoft MAI Code 2.1 与 GPT-6.2 同档、低价叙事的零星帖——**author-claim**，不是当天的主要话题。
 - 中文昇腾 10T / DeepInfer×魔搭线索：英文互动低，详见中文简报。

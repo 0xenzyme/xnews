@@ -15,11 +15,11 @@ The Chinese timeline mostly relayed two English official posts—OpenAI’s publ
 
 ## Today's must-reads
 
-1. **Gemini 4 Carbon/Argon API prices double starting Dec 1.** Bill impact for teams on Carbon/Argon via official or relay APIs; Neon was not shown rising in the earlier docs. No new Google promo post in-window. Heat: mostly doc relays, low engagement. Verification: **verified** against prior Google pricing/changelog citations; pricing page not re-fetched this run.
+1. **Gemini 4 Carbon/Argon API prices double starting Dec 1.** Bill impact for teams on Carbon/Argon via official or relay APIs; Neon was not shown rising in the earlier docs. No new Google promo post that day. Heat: mostly doc relays, low engagement. Verification: **verified** against prior Google pricing/changelog citations; the full pricing page was not re-checked.
 
-2. **OpenAI’s public “people must remain in control” principles.** [OpenAI](https://x.com/OpenAI/status/2127474840118702200) (~1.68M impressions, 5,622 likes); [sama anniversary](https://x.com/sama/status/2127481816756216165) (~1.51M, 26,527 likes). CN angle: policy narrative, not a model drop. Verification: **verified** official posts; full white paper not seen in-window.
+2. **OpenAI’s public “people must remain in control” principles.** [OpenAI](https://x.com/OpenAI/status/2127474840118702200) (~1.68M impressions, 5,622 likes); [sama anniversary](https://x.com/sama/status/2127481816756216165) (~1.51M, 26,527 likes). CN angle: policy narrative, not a model drop. Verification: **verified** official posts; a full policy white paper has not been found.
 
-3. **Anthropic lattice-cryptography theory papers.** [AnthropicAI](https://x.com/AnthropicAI/status/2127538548119339339) (~10.7M impressions, 44,989 likes). CN angle: safety research; heat is English-side. Verification: **verified** official post; individual PDFs not line-checked.
+3. **Anthropic lattice-cryptography theory papers.** [AnthropicAI](https://x.com/AnthropicAI/status/2127538548119339339) (~10.7M impressions, 44,989 likes). CN angle: safety research; heat is English-side. Verification: **verified** official post; individual PDFs have not been checked one by one.
 
 ## More topics
 

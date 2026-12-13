@@ -11,7 +11,7 @@ coverage: partial
 ---
 # X 中文热点简报（2026-12-11）
 
-中文主场几乎被路透「DeepSeek 拟约 2500 亿美元估值冲刺上交所科创板」独家点燃；公司官方 X 未见回应。同窗口的硬产品是英文官宣：Claude Duet 结束研究预览、Gemini Transcribe 1 / Live 1 上线，以及 Qwen-SVG。Anthropic 半百万访谈以英文为主。
+中文主场几乎被路透「DeepSeek 拟约 2500 亿美元估值冲刺上交所科创板」独家点燃；公司官方 X 未见回应。同一天的重要产品发布是英文官宣：Claude Duet 结束研究预览、Gemini Transcribe 1 / Live 1 上线，以及 Qwen-SVG。Anthropic 半百万访谈以英文为主。
 
 ## 今日必读
 

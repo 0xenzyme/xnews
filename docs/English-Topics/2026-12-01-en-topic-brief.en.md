@@ -22,4 +22,4 @@ Two safety and governance posts drove the English timeline: OpenAI said "people 
 ## More topics
 
 - **ChatGPT's fourth anniversary.** [sama](https://x.com/sama/status/2127481816756216165) says AI has progressed astonishingly far from the early preview, but he is excited for the next four years "with more reservations" and that limits are needed to ensure people remain in control. ~1.51M impressions, 26,532 likes. Verification: **verified**.
-- **Gemini 4 Carbon / Argon API prices double from Dec 1.** Took effect on the date set in Google developer docs; no new official X post in the window. Verification: docs **verified** (as cited in the 11/30 report).
+- **Gemini 4 Carbon / Argon API prices double from Dec 1.** Took effect on the date set in Google developer docs; no new official X post that day. Verification: docs **verified** (as cited in the 11/30 report).

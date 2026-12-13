@@ -19,7 +19,7 @@ The highest-reach English post was OpenAI's technical report on the energy, wate
 
 2. **Google AI Ultra 30-day pilot in third-party coding agents.** [GoogleAIStudio](https://x.com/GoogleAIStudio/status/2130793188353085868) says the Google AI Ultra plan works where you code, listing OpenCode, OpenClaw, Amp, Pi, Nous Research Hermes, Stencil OMP, and Vercel fx, with Gemini 4 Neon, Carbon, Hydrogen, and 3.5 Flash-Lite, and separate monthly limits that leave other limits untouched. Heat: ~687k impressions, 5,792 likes, 2,224 bookmarks. Verification: **verified**.
 
-3. **Paying Claude users complain quotas run out too fast.** [Claude Subscribers Frustrated](https://x.com/i/trending/2130210370312663379) gathers Pro/Max users saying the five-hour rolling limit and weekly quota run out in three or four days under heavy coding. Verification: user experience **author-claim**; no matching Anthropic quota-policy post found in the window.
+3. **Paying Claude users complain quotas run out too fast.** [Claude Subscribers Frustrated](https://x.com/i/trending/2130210370312663379) gathers Pro/Max users saying the five-hour rolling limit and weekly quota run out in three or four days under heavy coding. Verification: user experience **author-claim**; no matching Anthropic quota-policy post seen that day.
 
 ## More topics
 

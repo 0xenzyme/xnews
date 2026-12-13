@@ -11,7 +11,7 @@ coverage: partial
 ---
 # X 中文热点简报（2026-12-02）
 
-中文时间线几乎被 DeepSeek DeepInfer「昇腾生产推理代码开源」转述占满；@deepseek_ai 官方账号本窗口仍偏静音，讨论主要来自中文汇总帖与英文摘要帖。Claude 拒答/静默改代码争议以英文为主，中文有跟帖但不是主场。Gemini 涨价进入次日余波，无新官方价目帖。
+中文时间线几乎被 DeepSeek DeepInfer「昇腾生产推理代码开源」转述占满；@deepseek_ai 官方账号当天仍偏静音，讨论主要来自中文汇总帖与英文摘要帖。Claude 拒答/静默改代码争议以英文为主，中文有跟帖但不是主场。Gemini 涨价进入次日余波，无新官方价目帖。
 
 ## 今日必读
 
@@ -21,4 +21,4 @@ coverage: partial
 
 ## 更多话题
 
-- **周报中的 Claude Design 并入主应用、Apple Watch、Bedrock Managed Agents 等。** 二手汇总，本早报未逐条打开官方 changelog。核验：**unverified**。
+- **周报中的 Claude Design 并入主应用、Apple Watch、Bedrock Managed Agents 等。** 二手汇总，官方 changelog 尚未逐条核对。核验：**unverified**。

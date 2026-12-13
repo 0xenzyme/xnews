@@ -11,7 +11,7 @@ coverage: partial
 ---
 # X 英文热点简报（2026-12-09）
 
-前两天的竞技场传闻落地：Google 正式发布 Nano Banana 3，DeepMind 主帖约 772 万曝光，主打逐步编辑、物体隔离、图层拆分和透明背景；Gemini 应用称对全球用户免费推出。同窗口末尾，OpenAI 称 Microsoft 修补了一个由 Searchlight 使用 Codex 发现的 .NET Framework 严重漏洞。
+前两天的竞技场传闻落地：Google 正式发布 Nano Banana 3，DeepMind 主帖约 772 万曝光，主打逐步编辑、物体隔离、图层拆分和透明背景；Gemini 应用称对全球用户免费推出。当天晚些时候，OpenAI 称 Microsoft 修补了一个由 Searchlight 使用 Codex 发现的 .NET Framework 严重漏洞。
 
 ## 今日必读
 

@@ -11,13 +11,13 @@ coverage: partial
 ---
 # X 英文热点简报（2026-12-08）
 
-周一英文时间线有两条主线。一是 Nvidia、Microsoft、OpenAI 和 Notion 发起「Interoperable Context」，承诺让不同 AI 代理之间共享数据和上下文；Obsidian CEO kepano 随后发帖反驳，称真正的互操作不需要任何一方许可（约 24.5 万曝光）。二是社区开始贴 LMArena 上名为 gemini-nano-banana-2.1 的模型，把它读成 Nano Banana 3 的前兆；Google AI Studio 负责人 Logan Kilpatrick 在窗口末尾发了一条只有动图的帖子，被用户解读为预热。
+周一英文时间线有两条主线。一是 Nvidia、Microsoft、OpenAI 和 Notion 发起「Interoperable Context」，承诺让不同 AI 代理之间共享数据和上下文；Obsidian CEO kepano 随后发帖反驳，称真正的互操作不需要任何一方许可（约 24.5 万曝光）。二是社区开始贴 LMArena 上名为 gemini-nano-banana-2.1 的模型，把它读成 Nano Banana 3 的前兆；Google AI Studio 负责人 Logan Kilpatrick 在当天接近早上 8 点时发了一条只有动图的帖子，被用户解读为预热。
 
 ## 今日必读
 
 1. **Nvidia、Microsoft、OpenAI、Notion 发起 Interoperable Context。** 路透 12 月 7 日报道（[investing.com 转载](https://www.investing.com/news/stock-market-news/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable-5071503)）称，三家正在组建联盟，帮助用户在不同 AI 代理之间交换数据，依据是该倡议网站周一发布的一封信；Notion 也在其中；信中邀请其他公司加入，并说并非所有数据都需要共享，对话历史、记忆和个性化可以合理留在某个代理或平台内。The Verge 的 [@tomwarren](https://x.com/tomwarren/status/2130006548651102492)（约 2.05 万曝光、125 赞）和 [@verge](https://x.com/verge/status/2130009196724965763)（约 1.52 万曝光）称，该计划包括采用现有的 AI 互操作标准，必要时制定新标准。[@vibe_metrics](https://x.com/vibe_metrics/status/2130026288224031061) 称承诺的内容是换 AI 代理时技能、插件和指令能跟着用户走。核验：路透报道与 The Verge 帖 **verified**（报道存在及其内容）；联盟后续会交付什么尚无时间表。
 
-2. **kepano：互操作不需要许可。** Obsidian CEO [@kepano](https://x.com/kepano/status/2130033730664452365) 称，当数据存在第三方那里时，通过 API 连接两个应用不是互操作，而是「经许可的访问」；如果搬走自己的工作需要有效账号或厂商许可，用户就不拥有自己的上下文。他认为真正的互操作来自用户自己拥有的开放格式——纯文本、Markdown、JSON、CSV、SQLite，任何应用或代理都能离线读取一个文件夹，不需要登录或 API key；并邀请支持「file over app」的公司在一个开源仓库的名单上署名。热度：约 24.5 万曝光、2,023 赞、836 收藏，是本窗口该话题互动最高的帖。核验：观点帖 **author-claim**（立场表达）。
+2. **kepano：互操作不需要许可。** Obsidian CEO [@kepano](https://x.com/kepano/status/2130033730664452365) 称，当数据存在第三方那里时，通过 API 连接两个应用不是互操作，而是「经许可的访问」；如果搬走自己的工作需要有效账号或厂商许可，用户就不拥有自己的上下文。他认为真正的互操作来自用户自己拥有的开放格式——纯文本、Markdown、JSON、CSV、SQLite，任何应用或代理都能离线读取一个文件夹，不需要登录或 API key；并邀请支持「file over app」的公司在一个开源仓库的名单上署名。热度：约 24.5 万曝光、2,023 赞、836 收藏，是当天该话题互动最高的帖。核验：观点帖 **author-claim**（立场表达）。
 
 3. **社区：LMArena 上的 gemini-nano-banana-2.1 被指为 Nano Banana 3。** [@Mr_Salio](https://x.com/Mr_Salio/status/2130084141496496571)（上海 12 月 8 日 07:36）称「Nano Banana 3 is Stealth Routing on LmArena」，Google 正以「gemini nano banana 2.1」之名测试，「It looks nice」，并附样张（约 4,727 曝光、69 赞）。中文用户 [@zhang_baoqing](https://x.com/zhang_baoqing/status/2130074750382973172) 称 Nano Banana 3 目前在 LMArena 上以 `gemini-nano-banana-2.1` 的名称提供服务（约 521 曝光）。[@Angaisb_](https://x.com/Angaisb_/status/2130089635283890645) 发帖「We're finally getting Nano Banana 3」（约 4,864 曝光、184 赞）。核验：用户观察 **author-claim**；帖中没有 Google 官方确认该路由身份。
 

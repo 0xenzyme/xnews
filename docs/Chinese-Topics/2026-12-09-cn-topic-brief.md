@@ -11,7 +11,7 @@ coverage: partial
 ---
 # X 中文热点简报（2026-12-09）
 
-中文设计/自媒体快速跟进 Nano Banana 3，硬信息仍以谷歌英文官宣为准：DeepMind 称这是迄今最精确的图像模型，支持物体级编辑、图层/透明背景与多轮一致性；Gemini 应用向全球用户免费滚动，AI Studio / API 标价称与 Nano Banana 2.1 相同。同窗口 OpenAI 还披露 Codex 协助发现 .NET 严重漏洞。
+中文设计/自媒体快速跟进 Nano Banana 3，硬信息仍以谷歌英文官宣为准：DeepMind 称这是迄今最精确的图像模型，支持物体级编辑、图层/透明背景与多轮一致性；Gemini 应用向全球用户免费滚动，AI Studio / API 标价称与 Nano Banana 2.1 相同。同一天 OpenAI 还披露 Codex 协助发现 .NET 严重漏洞。
 
 ## 今日必读
 
@@ -21,5 +21,5 @@ coverage: partial
 
 ## 更多话题
 
-- **OpenAI：Codex 协助发现并协调修复 Windows .NET Framework 严重漏洞。** [@OpenAI](https://x.com/OpenAI/status/2130429982266843333) 约 57.7 万曝光、3,059 赞（12 月 8 日 22:31 UTC = 12 月 9 日 06:31 上海）。核验：官方自述 **verified**；CVE/CVSS 以微软公告为准，本早报未打开公告全文。
+- **OpenAI：Codex 协助发现并协调修复 Windows .NET Framework 严重漏洞。** [@OpenAI](https://x.com/OpenAI/status/2130429982266843333) 约 57.7 万曝光、3,059 赞（12 月 8 日 22:31 UTC = 12 月 9 日 06:31 上海）。核验：官方自述 **verified**；CVE/CVSS 以微软公告为准，微软公告全文尚未核对。
 - **Dotmail / Muse Ember 等周报项**未逐条核官方帖 → **unverified**。

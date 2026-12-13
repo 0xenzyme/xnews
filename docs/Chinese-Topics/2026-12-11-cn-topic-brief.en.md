@@ -11,7 +11,7 @@ coverage: partial
 ---
 # X Chinese Topic Brief (2026-12-11)
 
-CN stage dominated by a Reuters exclusive that DeepSeek may seek a ~$250B Shanghai STAR IPO; no company X confirmation. Same window’s hard products are English official: Claude Duet exits research preview, Gemini Transcribe 1/Live 1, and Qwen-SVG. Anthropic’s half-million interviews are EN-primary.
+CN stage dominated by a Reuters exclusive that DeepSeek may seek a ~$250B Shanghai STAR IPO; no company X confirmation. The same day's major product launches were English official: Claude Duet exits research preview, Gemini Transcribe 1/Live 1, and Qwen-SVG. Anthropic’s half-million interviews are EN-primary.
 
 ## Today's must-reads
 

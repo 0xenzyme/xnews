@@ -11,7 +11,7 @@ coverage: partial
 ---
 # X English Topic Brief (2026-12-09)
 
-The arena rumors of the previous two days resolved: Google launched Nano Banana 3, with the DeepMind post at about 7.72M impressions, focused on step-by-step editing, isolating objects, splitting scenes into layers, and transparent backgrounds; the Gemini app says it is rolling out free to users globally. Near the end of the window, OpenAI said Microsoft patched a serious .NET Framework vulnerability that Searchlight discovered using Codex.
+The arena rumors of the previous two days resolved: Google launched Nano Banana 3, with the DeepMind post at about 7.72M impressions, focused on step-by-step editing, isolating objects, splitting scenes into layers, and transparent backgrounds; the Gemini app says it is rolling out free to users globally. Later that day, OpenAI said Microsoft patched a serious .NET Framework vulnerability that Searchlight discovered using Codex.
 
 ## Today's must-reads
 

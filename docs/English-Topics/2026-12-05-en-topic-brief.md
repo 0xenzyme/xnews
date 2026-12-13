@@ -23,7 +23,7 @@ coverage: partial
 
 ## 更多话题
 
-- **Qwen 转述 Artificial Analysis：「150B 以下最智能」。** [致谢帖](https://x.com/Alibaba_Qwen/status/2128689014370918506) 约 9.2 万曝光、1,598 赞。核验：致谢帖 **verified**；排名说法是 Qwen 转述 AA，本期未打开 AA 原文。
+- **Qwen 转述 Artificial Analysis：「150B 以下最智能」。** [致谢帖](https://x.com/Alibaba_Qwen/status/2128689014370918506) 约 9.2 万曝光、1,598 赞。核验：致谢帖 **verified**；排名说法是 Qwen 转述 AA，AA 原文尚未核对。
 - **Arena：Qwen4-35B-A3B 在开源模型的 Code / Agent Arena 帕累托前沿上。** [@arena](https://x.com/arena/status/2128919828627144938) 称在 Code Arena: WebDev 上比 GPT-5.6 Luna 高 43 分、比 Claude Haiku 4.5 高 233 分，在 Agent Arena Index 上比 GPT-5.6 Luna 高 37 分，且成本更低（约 2,302 曝光）。另一条 [Arena 详情帖](https://x.com/arena/status/2128919833559654436) 称 Qwen Cloud 定价为每百万输入 token $0.06、输出 $0.48。核验：Arena 官方账号 **verified**。
 - **DesignArena 上架演示。** [@Intelligence_ai](https://x.com/Intelligence_ai/status/2128771120832922106)（约 2.35 万曝光、283 赞）称给 Qwen4-35B-A3B 与 Qwen3.6-35B-A3B 同一提示做一个阿马尔菲海岸滑板车游戏，新模型不到 2 分钟做出可玩版本，并称本次成本低 1.4 倍、速度快 1.1 倍。核验：**author-claim**（平台方演示）。
 - **Design Creativity Bench。** [@Kombaico](https://x.com/Kombaico/status/2128851826481180677) 称 Qwen4-35B-A3B 在该榜领跑所有开源权重模型，比 Kimi K3.1 Pro 便宜 97%、快 3.3 倍（约 607 曝光）。核验：**author-claim**。
