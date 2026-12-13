@@ -8,6 +8,33 @@ cd "$REPO"
 git config user.name "0xenzyme"
 git config user.email "11206822+0xenzyme@users.noreply.github.com"
 git pull -q --rebase origin main
+
+# Refuse to publish a changed report that is an outline or contains pipeline notes.
+# Only files that differ from the current docs copy are checked, so older editions
+# that are not part of this publish are left alone.
+CHECK="$REPO/scripts/check_reports.py"
+changed=()
+for c in Daily Chinese-Topics English-Topics; do
+  for f in "$SRC/$c"/*.md; do
+    [ -e "$f" ] || continue
+    n=$(basename "$f")
+    case "$n" in index.md|index.*.md) continue;; esac
+    if [ ! -e "docs/$c/$n" ] || ! cmp -s "$f" "docs/$c/$n"; then
+      changed+=("$f")
+    fi
+  done
+done
+if [ "${#changed[@]}" -gt 0 ]; then
+  if [ ! -f "$CHECK" ]; then
+    echo "publish check missing: $CHECK" >&2
+    exit 1
+  fi
+  if ! python3 "$CHECK" "${changed[@]}"; then
+    echo "publish blocked: rewrite the failing pages, then sync again" >&2
+    exit 1
+  fi
+fi
+
 for c in Daily Chinese-Topics English-Topics; do
   mkdir -p "$SRC/$c" "docs/$c"
   for f in "$SRC/$c"/*.md; do [ -e "$f" ] || continue; n=$(basename "$f"); case "$n" in index.md|index.*.md) continue;; esac
